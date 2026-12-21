@@ -9,7 +9,7 @@
 
 在仓库的 [Releases](https://github.com/SiEv1nZ/AmericasM-zh-CN/releases/latest) 页面下载：
 
-- **`AmericasM-4.0.1-中文汉化版.zip`**：完整包，包含原版 AmericasM 4.0.1 安装程序和汉化补丁，适合还没安装过的朋友。
+- **`AmericasM-4.0.1-zh-CN-full.zip`**（完整包，内含 `AmericasM-4.0.1-中文汉化版\` 文件夹）：包含原版 AmericasM 4.0.1 安装程序和汉化补丁，适合还没安装过的朋友。
 - **`AmericasM-4.0.1-zh-CN-patch.zip`**：仅汉化补丁，适合已经安装 AmericasM 4.0.1 的情况。
 
 完整包 SHA-256：`F4E0A2CCF529E4BCA4660266E2E75FB1098D4465EDDDCD3C46A2840B607C9AE3`
