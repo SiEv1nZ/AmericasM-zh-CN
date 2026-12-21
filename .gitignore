@@ -1,0 +1,9 @@
+dist/
+*.log
+*.zip
+!dist/.gitkeep
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
