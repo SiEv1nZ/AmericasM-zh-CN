@@ -1,0 +1,584 @@
+NAVIGATION	导航
+Home	首页
+Servers	服务器
+Direct Connect	直连
+Host	开服
+Resources	资源
+Graphics	画面
+Controls	操作
+Performance	性能
+Settings	设置
+Server Browser	服务器列表
+Server Details	服务器详情
+Play now	开始游戏
+Install	安装
+Install AmericasM	安装 AmericasM
+Install now	立即安装
+Continue	继续
+Dismiss	忽略
+Close	关闭
+Cancel	取消
+Change	更改
+Refresh	刷新
+Retry	重试
+Open	打开
+Send	发送
+Reset	重置
+Join	加入
+Connect	连接
+Download	下载
+Verify & repair	检查并修复
+Re-check	重新检查
+Restore	恢复
+Back up	备份
+Restore defaults	恢复默认设置
+Restore all defaults	恢复全部默认设置
+Open folder	打开文件夹
+Edit config	编辑配置
+Allow through firewall	允许通过防火墙
+Stop	停止
+Start	启动
+Update	更新
+Remove	移除
+Sign in	登录
+Sign out	退出登录
+Browse servers	浏览服务器
+Continue Playing	继续游戏
+CONTINUE PLAYING	继续游戏
+Players online	在线玩家
+POPULAR SERVERS	热门服务器
+View all servers	查看全部服务器
+Whitelist	白名单
+LAN	局域网
+Patch notes	更新日志
+PATCH NOTES & NEWS	更新日志与新闻
+No news right now.	暂无新闻。
+Get ready to play	准备开始游戏
+All set · 3 of 3	全部就绪 · 3/3
+* of 3 done	已完成 {1}/3
+All set. Click Continue to play.	全部就绪，点“继续”开始游戏。
+Do these three steps once. Your singleplayer saves are never touched.	这三步只需做一次，你的单人存档完全不会受影响。
+FIRST-TIME SETUP	首次设置
+Not installed	未安装
+Setup required	需要设置
+Checking…	正在检查…
+Ready to play	准备就绪
+Needs attention	需要处理
+Setup needed · v*	需要设置 · v{1}
+Checking… · v*	正在检查… · v{1}
+Ready to play · v*	准备就绪 · v{1}
+Needs attention · v*	需要处理 · v{1}
+Singleplayer saves untouched	单人存档不受影响
+* live · * players	在线服务器 {1} 个 · 在线玩家 {2} 人
+Community servers, proximity voice, and multiplayer data kept apart from your story saves.	社区服务器、近距离语音和联机数据，都与你的剧情存档分开存放。
+Pick your larp, VODKA, or fork folder.	选择 larp、VODKA 或分支版的文件夹。
+Game files linked	游戏文件已关联
+Pick the folder with game_scarlett_master.exe.	选择包含 game_scarlett_master.exe 的文件夹。
+AmericasM ready	AmericasM 已就绪
+v* ready	v{1} 已就绪
+Check the multiplayer files and start playing.	检查联机文件，然后开始游戏。
+Choose launcher	选择启动器
+Choose folder	选择文件夹
+Choose game files	选择游戏文件
+Open Setup to install	打开安装程序即可安装
+Help us fix bugs faster?	愿意帮我们更快修复问题吗？
+Send anonymous reports	发送匿名报告
+No thanks	不用了
+AmericasM closed unexpectedly	AmericasM 意外关闭
+AmericasM stopped last time	AmericasM 上次没有正常退出
+Send this crash	发送崩溃报告
+Copy crash ID	复制崩溃 ID
+CRASH ID	崩溃 ID
+Sending…	正在发送…
+SENT	已发送
+NEVER SENT	绝不发送
+AmericasM	AmericasM
+AMERICASM v*	AMERICASM v{1}
+Continue: *	继续：{1}
+OPEN SETUP	打开安装程序
+Setup	安装程序
+Skip	跳过
+Looking for servers…	正在搜索服务器…
+* of * servers · * players online	显示 {1}/{2} 个服务器 · 在线玩家 {3} 人
+* online · * players	在线服务器 {1} 个 · 在线玩家 {2} 人
+Hide Empty	隐藏空服务器
+Hide Full	隐藏满员服务器
+Search servers	搜索服务器
+No servers match your search	没有找到匹配的服务器
+Try another name, tag, or clear the search box.	换个名称或标签试试，或者清空搜索框。
+No servers match your toggles	没有符合筛选条件的服务器
+Turn off Hide Empty or Hide Full to see more servers.	想看更多服务器，可以关闭“隐藏空服务器”或“隐藏满员服务器”。
+No Roleplay servers found	未找到角色扮演服务器
+No Freeroam servers found	未找到自由模式服务器
+No Drift servers found	未找到漂移服务器
+No favorites yet	还没有收藏
+Press the star on any server to keep it here.	点一下任意服务器上的星标，就能收藏到这里。
+No LAN servers found	未找到局域网服务器
+Start a server on your network, then refresh.	先在局域网里开服，然后刷新。
+No servers found	未找到服务器
+Refresh in a moment, or join a server by its address.	稍后刷新试试，或者用服务器地址直连。
+Try switching to All or refreshing the server list.	切到“全部”看看，或者刷新一下服务器列表。
+Found on your local network	在局域网中发现
+Server / Players	服务器 / 玩家
+Players	玩家
+Server	服务器
+Name	名称
+Ping	延迟
+Favorites	收藏
+All	全部
+Roleplay	角色扮演
+Freeroam	自由模式
+Drift	漂移
+All servers	全部服务器
+Show all	显示全部
+Show less	收起
+Show all *	查看全部 {1} 项
+Loading players…	正在加载玩家列表…
+Player list not shared by this server.	该服务器没有提供玩家列表。
+Couldn't load the player list. Try again later.	玩家列表加载失败，请稍后再试。
+This server hides player names.	这个服务器不显示玩家名称。
+Nobody is playing right now.	现在没人在玩。
+The server is offline.	服务器不在线。
+The player list is out of date. It updates when the server reports again.	玩家列表不是最新的，等服务器下次更新后会自动刷新。
+This server hasn't sent its player list to AmericasM yet.	这个服务器还没有把玩家列表发给 AmericasM。
+Loading resources…	正在加载资源列表…
+Resource list not shared by this server.	该服务器没有提供资源列表。
+Couldn't load the resource list. Try again later.	资源列表加载失败，请稍后再试。
+Not received from this server yet. The list appears after the server's next update.	还没收到这个服务器的数据，等它下次更新后就会显示列表。
+Last synced *. * running.	上次同步：{1}。正在运行 {2} 个资源。
+* running · synced *	正在运行 {1} 个资源 · 上次同步：{2}
+Verified	已验证
+Favorited	已收藏
+Favorite	收藏
+Downloading *%	正在下载 {1}%
+Cached	已缓存
+Pre-download	预下载
+Instant join (cached)	立即加入（已缓存）
+Copy server link	复制服务器链接
+Copy address	复制地址
+Offline	离线
+Whitelisted	已加入白名单
+Peak (24h)	24 小时峰值
+* peak (24h)	24 小时峰值 {1}
+Address	地址
+Website	网站
+Discord	Discord
+Signed	已签名
+Details	详情
+Profile	简介
+Language	语言
+Last update	上次更新
+Checking application status...	正在查询申请状态…
+Apply on this server's website or Discord.	请到这个服务器的网站或 Discord 申请。
+External apply	前往申请
+Your player ID is whitelisted on this server.	你的玩家 ID 已通过该服务器的白名单审核。
+Approved	已通过
+Application sent. Waiting for staff to review it.	申请已提交，正在等待管理员审核。
+Pending review	待审核
+Withdrawing...	正在撤回申请…
+Withdraw	撤回申请
+Check status	查看状态
+Previous application was declined.	上一次申请没有通过。
+Your last application was declined. You can apply again after the wait.	你上次的申请没有通过，等待期结束后可以再次申请。
+Declined	未通过
+Close form	收起表单
+Apply again	重新申请
+Apply right here using your AmericasM player ID.	直接用你的 AmericasM 玩家 ID 在这里申请。
+Applications open	正在接受申请
+Apply to server	申请加入服务器
+Load form	加载申请表
+Whitelist application	白名单申请
+Display name *	显示名称 *
+Your in-game name	游戏内昵称
+Type your answer...	请输入你的回答…
+Select an option	请选择一项
+Click to cycle	点击切换
+Submitting...	提交中…
+Submit application	提交申请
+Join any server by its address, or paste an americasm:// invite link.	填服务器地址就能加入任意服务器，也可以粘贴 americasm:// 邀请链接。
+Example: play.example.com:30120, or a join code like AM-K7QP-3XWD	示例：play.example.com:30120，或 AM-K7QP-3XWD 这样的加入码
+Join code *: press Connect to find the server	加入码 {1}：点“连接”查找服务器
+Ready to connect to *	可以连接到 {1} 了
+That doesn't look right. Use host:port or a join code (AM-XXXX-XXXX).	格式好像不太对。请输入 host:port 或加入码（AM-XXXX-XXXX）。
+Performance mode	性能模式
+Uses less memory for smoother frame rates on modest PCs.	内存占用更低，配置一般的电脑也能跑得更流畅。
+LIVE SERVER PREVIEW	实时服务器预览
+RECENT SERVERS	最近加入的服务器
+Servers you join show up here.	你加入过的服务器会显示在这里。
+Rejoin	再次加入
+Version *	版本 {1}
+Game	游戏
+Launcher folder	启动器文件夹
+Not set up yet	尚未设置
+* detected	检测到 {1} 个
+Game files folder	游戏文件目录
+Found	已找到
+Not set	未设置
+Select the folder holding game_scarlett_master.exe	选择 game_scarlett_master.exe 所在的文件夹
+Install & updates	安装与更新
+AmericasM client files	AmericasM 客户端文件
+Automatic updates	自动更新
+Streaming cache	流式加载缓存
+Experimental builds	实验性版本
+Get new fixes and features before the next release. They may be less stable.	能提前用上下个正式版才有的修复和新功能，但稳定性可能稍差。
+Player ID	玩家 ID
+Player identity	玩家身份
+Back up your private player ID so your characters follow you to a new PC.	备份你的私人玩家 ID，换电脑时角色也能一起带过去。
+Help	帮助
+Send anonymous bug reports	发送匿名问题报告
+Crashes and broken scripts, natives or in-game pages are sent without your name, IP or player ID.	会发送崩溃信息，以及脚本、原生函数或游戏内页面出错的情况，不附带你的姓名、IP 或玩家 ID。
+Export report	导出报告
+Open logs	打开日志
+Logs & crash reports	日志与崩溃报告
+Open the log folder, or save a report without personal details for support.	打开日志文件夹，或保存一份不含个人信息的报告，方便反馈问题。
+Setup guide	设置指南
+Re-open the 3-step setup checklist on the Home screen.	在首页重新打开三步设置清单。
+Report a bug	反馈问题
+Say what went wrong in one line. Your game logs go with it, without your name, IP or player ID.	用一句话描述遇到的问题，游戏日志会一并发送，不附带你的姓名、IP 或玩家 ID。
+e.g. My car fell through the road near the airport	例如：我的车在机场附近掉到路面下面去了
+Singleplayer saves are never touched by AmericasM. Multiplayer data lives in its own folder.	AmericasM 绝不会改动单人存档，联机数据保存在单独的文件夹里。
+Community resources	社区资源
+Browse scripts, maps and vehicles. Open a listing for the source, instructions and comments.	浏览脚本、地图和载具。点开条目就能看到源码、使用说明和评论。
+Choose a category to browse.	选择一个分类开始浏览。
+Couldn't load the resource catalog. Use Refresh to try again.	资源目录加载失败，点“刷新”再试试。
+* resources · Page * of *	{1} 个资源 · 第 {2} 页，共 {3} 页
+Next	下一页
+Previous	上一页
+No resources on this page.	这一页没有资源。
+View listing	查看详情
+rating	条评分
+ratings	条评分
+*/5 from * user *	{1}/5 分 · 来自 {2} 位用户的评分
+Host default	跟随主机
+Host defaults	跟随主机
+Balanced	均衡
+Quality	画质
+Custom	自定义
+Match monitor	匹配显示器
+Borderless fullscreen	无边框全屏
+Windowed	窗口化
+Hardware	硬件加速
+Software	软件渲染
+Off	关闭
+On	开启
+Automatic (Windows decides)	自动（由 Windows 决定）
+Power saving	省电
+High performance	高性能
+* fps	{1} 帧/秒
+Graphics settings	画面设置
+Preset	预设
+Performance runs lightest, Quality the prettiest. Changing any single option below makes it Custom.	“性能”最省资源，“画质”效果最好；只要改动下面任意一项，预设就会变成“自定义”。
+Display and picture	显示与画面
+Choices marked Host default leave the game exactly as the host starts it.	选择“跟随主机”，游戏就会完全沿用主机启动时的设置。
+Picture choices for multiplayer. They apply the next time the game starts and are saved on this PC.	联机时的画面选项，下次启动游戏时生效，并保存在本机。
+How the game uses memory and your processor. Saved on this PC and used the next time the game starts.	影响游戏对内存和处理器的使用方式。设置保存在本机，下次启动游戏时生效。
+Memory and shaders	内存与着色器
+Console profile	Xbox 配置
+Series S mode	Series S 模式
+Starts the game as an Xbox Series S: uses less memory for smoother frame rates on modest PCs.	以 Xbox Series S 模式启动游戏：内存占用更低，配置一般的电脑也能跑得更流畅。
+Choose the keys for the game's own actions. Resources can add their own, which show here too.	给游戏自带的操作设置按键。资源也能添加自己的按键，同样会显示在这里。
+Click a key, then press the new one. Esc cancels. Changes apply the next time the game starts.	点一下要改的按键，再按下新按键。按 Esc 取消。改动会在下次启动游戏时生效。
+Game actions	游戏操作
+core	核心
+From resources	资源添加的按键
+Press a key…	请按一个键…
+Default *	默认 {1}
+Graphics card	显卡
+The card Windows runs the game on. Applies the next time the game starts.	Windows 运行游戏时使用的显卡，下次启动游戏时生效。
+Resolution	分辨率
+Size the game renders at. Match monitor uses your main monitor's size.	游戏画面的渲染分辨率。“匹配显示器”会采用主显示器的分辨率。
+Window mode	窗口模式
+Borderless fills the monitor. Windowed uses a movable window.	无边框会铺满整个显示器；窗口化则会打开一个可移动的窗口。
+HDR10	HDR10
+On requests HDR10 when Windows HDR is enabled. Host default inherits the host setting.	开启后，如果 Windows 已启用 HDR，游戏会请求使用 HDR10；“跟随主机”则沿用主机的设置。
+Frame-rate cap	帧率上限
+Frames per second the game aims for.	游戏希望达到的帧率（每秒帧数）。
+VSync	垂直同步
+Waits for the display's refresh before showing a frame.	显示每一帧前，都会等待显示器完成刷新。
+Ultrawide	超宽屏
+The host's patches for 21:9 and wider monitors. Set Resolution to Match monitor too.	主机用于适配 21:9 及更宽屏幕的补丁。分辨率也要设为“匹配显示器”。
+Ray tracing	光线追踪
+Hardware needs a ray-tracing card. Off is the lightest.	“硬件加速”需要支持光线追踪的显卡；选“关闭”开销最小。
+DLSS preset	DLSS 预设
+Which DLSS model the upscaler uses (NVIDIA cards).	DLSS 超分辨率使用哪个模型（NVIDIA 显卡）。
+Texture memory	纹理内存
+How much texture detail stays loaded. Lower helps cards with little video memory.	决定内存中保留多少纹理细节。显存较小的显卡可以调低。
+Shader build workers	着色器编译线程
+Threads that build shaders while you play. More is faster on a strong CPU.	边玩边编译着色器所用的线程数。CPU 够强的话，调高会更快。
+Build shaders when needed	需要时再编译着色器
+Starts faster, with a short hitch the first time something new shows up.	启动更快，但第一次遇到新内容时会短暂卡一下。
+Async compute	异步计算
+Lets the card run work side by side. Turn off if you see flicker.	让显卡同时处理多项任务。出现画面闪烁时可以关掉。
+Performance overlay	性能信息浮层
+Shows frame rate and timings in the corner of the game.	在游戏画面角落显示帧率和每帧耗时。
+Developer console	开发者控制台
+Push to talk (proximity voice)	按住说话（近距离语音）
+Player scoreboard (hold)	玩家计分板（按住查看）
+Open chat	打开聊天
+Photo mode	拍照模式
+Drop held weapon	丢弃手中武器
+Left turn indicator	左转向灯
+Right turn indicator	右转向灯
+Hazard lights	双闪灯
+Command palette	命令面板
+Notification inbox	通知中心
+HUD layout editor	HUD 布局编辑器
+Streamer mode	主播模式
+Host a Server	在本机开服
+Run your own AmericasM server on this PC. You and your friends join it like any other server.	在这台电脑上开自己的 AmericasM 服务器，你和朋友照常加入就行，和其他服务器没两样。
+Your servers	你的服务器
+Join my server	加入我的服务器
+Control panel	控制面板
+Invite friends	邀请好友
+Update to *	更新到 {1}
+Running · * of * players · *	运行中 · {1}/{2} 人在线 · {3}
+Updating...	更新中…
+Starting...	启动中…
+Stopped	已停止
+* (your Wi-Fi)	{1}（你的 Wi-Fi）
+port *	端口 {1}
+code: waiting for the server list	加入码：正在等待服务器列表
+Address *  ·  Join code *	地址 {1}  ·  加入码 {2}
+*  ·  port *	{1}  ·  端口 {2}
+Friends on your Wi-Fi join with Invite friends. Friends over the internet need UDP port 30120 and TCP port 30122 open on your router, or a VPS. Guide: docs/START_HERE.md on the AmericasM GitHub page.	同一 Wi-Fi 下的朋友，用“邀请好友”就能加入。外网的朋友则需要在你的路由器上开放 UDP 30120 和 TCP 30122 端口，或者改用 VPS。具体步骤见 AmericasM GitHub 页面上的 docs/START_HERE.md。
+Make a new server	创建新服务器
+How do you want to set up your server?	你想怎么设置服务器？
+Easy	简易
+Three short choices in plain words. Best if you haven't run a server before.	三个简单选择，都是大白话。第一次开服，选它最省心。
+Advanced	高级
+You pick the folder and every number. Then edit the config file by hand.	自己选文件夹、填各项参数，之后手动改配置文件。
+Server name (sv_hostname)	服务器名称（sv_hostname）
+What is your server called?	你的服务器叫什么名字？
+Starter (preset and recipe)	开局类型（预设与玩法模板）
+What kind of server?	想开哪种服务器？
+Max players (sv_maxclients, 1 to 1024)	最大玩家数（sv_maxclients，1 到 1024）
+Folder (must be new or empty)	文件夹（必须是新建的或空的）
+Ports, the control panel address and every other setting are in the config file: use Edit config after it is made, or the control panel's Advanced setup.	端口、控制面板地址等其余设置都写在配置文件里。服务器建好后，可以用“编辑配置”修改，也可以到控制面板的“高级设置”里调整。
+How many players at once?	最多同时在线多少人？
+64 is fine for most servers.	大多数服务器 64 人就够了。
+It goes in *	会创建在 {1}
+Create server	创建服务器
+Create my server	创建我的服务器
+Switch to Easy	切换到简易模式
+Switch to Advanced	切换到高级模式
+Downloads the server for version * from the official GitHub release and checks it against the release's checksums before anything is installed.	从官方 GitHub 发布页下载 {1} 版服务器，安装前还会用发布包提供的校验和进行核对。
+Add existing server	添加已有服务器
+Server resources	服务器资源
+Add an existing server folder, then start the server and choose Manage to sign in on the Resources page. You can also use its scripts panel in your browser.	先添加已有的服务器文件夹，再启动服务器；之后点“管理”登录资源页。也可以直接在浏览器里使用它的脚本面板。
+Browse resources	浏览资源
+Managed servers on this PC	本机管理的服务器
+No managed servers found. Choose Add existing server to register a server folder.	没有找到已管理的服务器。点“添加已有服务器”，把服务器文件夹登记进来。
+Local panel disabled or unsupported	本地控制面板已关闭或不受支持
+Open scripts panel	打开脚本面板
+Manage	管理
+Max players must be a whole number from 1 to 1024.	最大玩家数必须是 1 到 1024 之间的整数。
+Couldn't find your Documents folder. Use Advanced.	找不到你的“文档”文件夹，请改用高级模式。
+Couldn't start making the server. Try again.	没能开始创建服务器，请重试。
+Your server is ready. Starting it now.	你的服务器准备好了，现在开始启动。
+Updated. Files it replaced are in *. Starting the server.	已更新，被替换的旧文件都在 {1} 里。正在启动服务器。
+Starting. Its window shows what it is doing; keep it open.	正在启动。服务器窗口会显示进度，别把它关掉。
+The server saves and stops.	服务器会先存档，再停止运行。
+Updating to *. The server saves and stops first.	正在更新到 {1}。服务器会先存档再停止。
+The control panel is switched off in this server's config (web_panel_bind).	这个服务器的配置里关闭了控制面板（web_panel_bind）。
+Looking up *...	正在查找 {1}…
+No server is online with the code *. Check it with your friend.	当前没有加入码为 {1} 的在线服务器，请和朋友核对一下。
+Too many tries. Wait a minute and try again.	尝试次数过多，等一分钟后再试。
+Couldn't reach the server list. Check your internet connection.	连不上服务器列表，请检查一下网络连接。
+code *	加入码 {1}
+address *	地址 {1}
+Join my AmericasM server: in Direct Connect type *	加入我的 AmericasM 服务器：在直连中输入 {1}
+Invite with your join code and address	用加入码和地址邀请好友
+Couldn't find this PC's network address. Friends use Direct Connect with your IP and port * .	找不到这台电脑的网络地址。朋友可以用你的 IP 和端口 {1} 直连。
+Couldn't open the folder.	打不开这个文件夹。
+This server has no config file yet.	这个服务器还没有配置文件。
+Couldn't open Notepad.	打不开记事本。
+If Windows asked and you said yes, friends on your network can now join.	如果 Windows 弹窗时你点了“是”，同一网络里的朋友现在就能加入了。
+The firewall rule wasn't added.	防火墙规则没添加成功。
+just started	刚刚启动
+up * min	已运行 {1} 分钟
+up * h * min	已运行 {1} 小时 {2} 分钟
+Server address	服务器地址
+Join link	加入链接
+My Server	我的服务器
+My server	我的服务器
+Server settings changed. Check the list again.	服务器设置已更改，请重新查看列表。
+Couldn't open the local server panel.	打不开本机服务器面板。
+Couldn't open the community resource.	打不开社区资源。
+AmericasM isn't installed yet. Open Setup to install it.	还没安装 AmericasM，打开安装程序就能装好。
+Couldn't save the bug report.	无法保存问题反馈。
+Write a few words about the bug first.	请先简单说说遇到了什么问题。
+Bug report sent to the developers. Thanks for helping!	问题反馈已发给开发者，感谢你的帮助！
+* bug reports to the developers. Thanks for helping!	已向开发者发送 {1} 条问题反馈，感谢你的帮助！
+Couldn't send the bug report now (*). It goes out on the next start.	现在无法发送问题反馈（{1}），下次启动时会自动发送。
+Couldn't save the bug report: *	无法保存问题反馈：{1}
+Couldn't save the bug report setting.	无法保存问题反馈设置。
+Anonymous bug reports are on. Thank you! Change it any time in Settings.	已开启匿名问题反馈，谢谢！你可以随时在设置中更改。
+Anonymous bug reports are off.	已关闭匿名问题反馈。
+Couldn't find the game's logs.	找不到游戏日志。
+Crash sent to the developers. Thanks for helping!	崩溃报告已发给开发者，感谢你的帮助！
+Couldn't send the crash: *	无法发送崩溃报告：{1}
+Sent an anonymous bug report to the developers. Thanks for helping!	已向开发者发送一条匿名问题反馈，感谢你的帮助！
+Sent * anonymous bug reports to the developers. Thanks for helping!	已向开发者发送 {1} 条匿名问题反馈，感谢你的帮助！
+Couldn't look for servers. Direct Connect still works.	服务器搜索失败，但仍可使用直连。
+The server list can't be reached right now. Saved servers and Direct Connect still work.	服务器列表暂时连不上，已保存的服务器和直连仍可使用。
+The internet server list can't be reached right now. LAN and Direct Connect still work.	在线服务器列表暂时连不上，局域网和直连仍可使用。
+The catalog request ended unexpectedly.	加载资源目录时意外中断了。
+All server assets are already cached.	这个服务器的资源已经全部缓存好了。
+This server doesn't offer pre-download yet. Its files download when you join.	这个服务器还不支持预下载，加入时才会下载文件。
+Install AmericasM first so cached server assets have a destination folder.	要先装好 AmericasM，缓存的服务器资源才有地方放。
+This server's files are already downloaded. You can join right away.	这个服务器的文件已经下载好了，现在就能加入。
+Downloaded * MB. You can join right away.	已下载 {1} MB，现在就能加入。
+Pre-download failed: *	预下载失败：{1}
+Select your existing AmericasM server folder	选择现有的 AmericasM 服务器文件夹
+Server added. Choose Manage when it is running.	服务器已添加，等它运行后点“管理”。
+That server is already registered.	这个服务器已经添加过了。
+Server saved, but the list could not be refreshed.	服务器已保存，但列表没能刷新。
+Couldn't locate your player identity key path.	找不到你的玩家身份密钥存放位置。
+Couldn't prepare your player ID: *	无法准备玩家 ID：{1}
+Player ID not created yet: *	玩家 ID 还没创建：{1}
+This server isn't taking in-launcher applications right now.	这个服务器目前不接受在启动器里提交的申请。
+Whitelist form is not loaded.	白名单表单还没加载。
+Whitelist form is still loading.	白名单表单还在加载中。
+Enter your display name before submitting.	提交前请先填好显示名称。
+Please fill in "*".	请先填写“{1}”。
+"*" must be at most * characters.	“{1}”最多 {2} 个字符。
+Invalid server address.	服务器地址不正确。
+Your whitelist application was approved. You can join now.	你的白名单申请已通过，现在可以加入了。
+Your whitelist application was declined.	你的白名单申请被拒绝了。
+Application declined: *	申请被拒绝：{1}
+Whitelist application status updated.	白名单申请状态已更新。
+Whitelist application submitted. Check back here for approval.	白名单申请已提交，请稍后回来查看审核结果。
+Couldn't submit application: *	无法提交申请：{1}
+Whitelist application withdrawn.	白名单申请已撤回。
+Couldn't withdraw application: *	无法撤回申请：{1}
+Enter a server address first, or pick a server.	请先输入服务器地址，或从列表里选一个服务器。
+That address doesn't look right. Use host:port, for example play.example.com:30120.	这个地址看起来不对。请按 host:port 的格式填写，例如 play.example.com:30120。
+Couldn't open AmericasM Setup.	打不开 AmericasM 安装程序。
+AmericasM is already running, so it was brought to the front. Close it first to join another server.	AmericasM 已经在运行，已为你切到前台。要加入其他服务器，请先关闭它。
+AmericasM is still starting. Wait for its window, or close it in Task Manager to start again.	AmericasM 还在启动。请等它的窗口出现，或在任务管理器里关掉它，再重新启动。
+Favorites need an installed AmericasM profile.	要使用收藏功能，需要先安装 AmericasM。
+Couldn't save the favorite: *	无法保存收藏：{1}
+* added to favorites. You'll get a notice when it comes online or has room.	已收藏 {1}。它上线或有空位时会通知你。
+* removed from favorites.	已取消收藏 {1}。
+Couldn't save the performance setting.	无法保存性能设置。
+Set up AmericasM first, then these choices can be saved.	请先完成 AmericasM 的设置，之后才能保存这些选项。
+Couldn't save the choice.	选项没能保存。
+Couldn't save the keys.	无法保存按键设置。
+That key can't be used for a bind. Try another, or Esc to cancel.	这个键不能绑定，请换一个，或按 Esc 取消。
+Experimental builds on. The next Play downloads the newest test build.	已开启实验版。下次开始游戏时会下载最新的测试版。
+Experimental builds off. The next Play goes back to the stable release.	已关闭实验版。下次开始游戏时会换回稳定版。
+Couldn't save the update setting.	无法保存更新设置。
+* copied.	已复制：{1}
+Couldn't copy to the clipboard.	没能复制到剪贴板。
+Couldn't open the logs folder.	打不开日志文件夹。
+There are no logs yet. They appear after the first game start.	目前还没有日志，第一次启动游戏后才会出现。
+Report saved to * with personal details removed.	报告已保存到 {1}，已隐去个人信息。
+Couldn't save the report: *	无法保存报告：{1}
+Couldn't find this PC's player ID.	找不到这台电脑的玩家 ID。
+Couldn't find your Desktop folder.	找不到你的桌面文件夹。
+Player ID saved to *. Keep it private: whoever has it plays as you.	玩家 ID 已保存到 {1}。请务必保密：谁拿到它，谁就能用你的身份玩游戏。
+Couldn't back up the player ID: *	无法备份玩家 ID：{1}
+Choose your AmericasM player ID backup	选择你的 AmericasM 玩家 ID 备份文件
+That file is not an AmericasM player ID backup.	这个文件不是 AmericasM 玩家 ID 备份。
+This PC already plays with that player ID.	这台电脑已经在用那个玩家 ID 了。
+Play as the player in this backup?	要用这个备份里的玩家身份玩游戏吗？
+Restore player ID	还原玩家 ID
+Player ID restored. Join a server to get your characters back.	玩家 ID 已还原。加入服务器即可找回你的角色。
+Couldn't restore the player ID: *	无法还原玩家 ID：{1}
+Switched launcher folder. Checking your build...	已切换启动器文件夹，正在检查游戏版本…
+Selected folder. Click Verify & repair to install AmericasM there.	已选择文件夹。点“校验并修复”就能把 AmericasM 装到这里。
+Select your launcher folder (e.g. larp, VODKA)	选择你的启动器文件夹（例如 larp、VODKA）
+Choose your launcher folder first.	请先选择你的启动器文件夹。
+That folder doesn't contain game_scarlett_master.exe.	这个文件夹里没有 game_scarlett_master.exe。
+Game files folder saved.	游戏文件夹已保存。
+Couldn't save the game files folder: *	无法保存游戏文件夹：{1}
+Select your game files folder (holds game_scarlett_master.exe)	选择你的游戏文件夹（里面要有 game_scarlett_master.exe）
+AmericasM Setup opened in a new window.	AmericasM 安装程序已在新窗口中打开。
+Couldn't open your web browser.	打不开浏览器。
+That link isn't safe to open.	这个链接不安全，不能打开。
+Checking your install again.	正在重新检查安装情况。
+Couldn't prepare the join: *	无法完成加入前的准备：{1}
+Couldn't join: *	无法加入：{1}
+Warmed	已预热
+Up to date	已是最新
+Choose Host	去开服
+Manage resources on a local server	管理本机服务器上的资源
+Waiting for the local Host…	正在等待本地主机…
+Review the source first. Install and Update start the author’s code on this Host. Remove moves it to the recovery archive.	请先查看源码。“安装”和“更新”会在这台主机上运行作者的代码，“移除”则只会把它移到恢复存档。
+Enter the running Host’s admin token. The launcher sends it only to the local address above and never saves it.	请输入运行中主机的管理员令牌。启动器只会把它发给上方的本地地址，绝不会保存。
+Admin token	管理员令牌
+No linked repository.	没有关联的代码仓库。
+Installed  ·  * *	已安装  ·  {1} {2}
+  ·  Requires *	  ·  需要 {1}
+Finish	完成
+Later	稍后
+Back	返回
+Yes	是
+No	否
+OK	确定
+Page * of *	第 {1} 页，共 {2} 页
+* resources	{1} 个资源
+* players	{1} 名玩家
+* ms	{1} 毫秒
+*p/s	{1} 个/秒
+Host: *	主机：{1}
+Host: * (!)	主机：{1}（！）
+Checking host...	正在检查主机…
+* Checks Need Attention	有 {1} 项检查需要注意
+1 Check Needs Attention	有 1 项检查需要注意
+Ready to Play	准备就绪
+Not detected	未检测到
+Not selected	未选择
+Game & Install	游戏与安装
+Pipeline Cache	管线缓存
+Host Runtime	主机运行环境
+Updates	更新
+First-run warm-up	首次启动预热
+Cache ready	缓存就绪
+Setup needed	需要设置
+Install needed	需要安装
+Ready to install	可以安装
+v* · Auto	v{1} · 自动
+v* · Manual	v{1} · 手动
+Game build not supported	当前游戏版本不受支持
+Check game path	检查游戏路径
+All languages  *	所有语言  {1}
+All  *	全部  {1}
+Roleplay  *	角色扮演  {1}
+Freeroam  *	自由模式  {1}
+Drift  *	漂移  {1}
+Favorites  *	收藏  {1}
+LAN  *	局域网  {1}
+English  *	英语  {1}
+Portuguese  *	葡萄牙语  {1}
+Spanish  *	西班牙语  {1}
+French  *	法语  {1}
+German  *	德语  {1}
+Polish  *	波兰语  {1}
+Other languages  *	其他语言  {1}
+International  *	国际  {1}
+EN  *	英语  {1}
+PT  *	葡萄牙语  {1}
+ES  *	西班牙语  {1}
+FR  *	法语  {1}
+DE  *	德语  {1}
+PL  *	波兰语  {1}
+Other  *	其他  {1}
+Intl  *	国际  {1}
+*  International	{1}  国际
+*  English	{1}  英语
+*  Portuguese	{1}  葡萄牙语
+*  Spanish	{1}  西班牙语
+*  French	{1}  法语
+*  German	{1}  德语
+*  Polish	{1}  波兰语
+*  EN	{1}  英语
+*  PT	{1}  葡萄牙语
+*  ES	{1}  西班牙语
+*  FR	{1}  法语
+*  DE	{1}  德语
+*  PL	{1}  波兰语
+* is kept by the game.	{1} 是游戏保留的按键。
+* can't be used for a key bind.	{1} 不能用来绑定按键。
+Already used by "*".	已被“{1}”占用。
+That action is not in the list.	列表里没有这个动作。
